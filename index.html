@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جمال — معرض التصاميم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Cairo:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<header class="page-header">
+  <span class="eyebrow">// Designes</span>
+  <h1>معرض <span class="accent">التصاميم</span></h1>
+  <p>مجموعة مختارة من أعمالي في التصميم الجرافيكي</p>
+</header>
+
+<main class="gallery" id="gallery">
+
+  <figure class="card" style="--i:0">
+    <img src="Designes/نهائي.png" alt="تصميم نهائي 01" loading="lazy">
+    <span class="card-index">01</span>
+  </figure>
+
+  <figure class="card" style="--i:1">
+    <img src="Designes/نتيجه نهائيه1.png" alt="نتيجة نهائية 01" loading="lazy">
+    <span class="card-index">02</span>
+  </figure>
+
+  <figure class="card" style="--i:2">
+    <img src="Designes/نتيجه نهائيه 2.png" alt="نتيجة نهائية 02" loading="lazy">
+    <span class="card-index">03</span>
+  </figure>
+
+  <figure class="card" style="--i:3">
+    <img src="Designes/نتيجه نهائيه.png" alt="نتيجة نهائية 03" loading="lazy">
+    <span class="card-index">04</span>
+  </figure>
+
+  <figure class="card" style="--i:4">
+    <img src="Designes/نتيجه نهائيه 4.png" alt="نتيجة نهائية 04" loading="lazy">
+    <span class="card-index">05</span>
+  </figure>
+
+  <figure class="card" style="--i:5">
+    <img src="Designes/2نهائي.png" alt="تصميم نهائي 02" loading="lazy">
+    <span class="card-index">06</span>
+  </figure>
+
+</main>
+
+<footer class="page-footer">
+  <span>© <span id="year"></span> جمال</span>
+</footer>
+
+<!-- مودال عرض الصورة -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
